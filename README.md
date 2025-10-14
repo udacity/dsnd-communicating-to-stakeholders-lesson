@@ -26,9 +26,24 @@ The full set of files related to this course are owned by Udacity, so they are n
 
 ## File Descriptions <a name="files"></a>
 
-There are 3 notebooks available here to showcase work related to the above questions.  Each of the notebooks is exploratory in searching through the data pertaining to the questions showcased by the notebook title.  Markdown cells were used to assist in walking through the thought process for individual steps.  
+There are 3 notebooks available here to showcase work related to the above questions. Namely 'HowToBreakIntoTheField.ipynb', BootcampStats.ipynb' and 'Salary.ipynb'.  Each of the notebooks is exploratory in searching through the data pertaining to the questions showcased by the notebook title.  Markdown cells were used to assist in walking through the thought process for individual steps.  
 
-There is an additional `.py` file that runs the necessary code to obtain the final model used to predict salary.
+There is an additional `.py` file ('Salary_ML.py') that runs the necessary code to obtain the final model used to predict salary.
+
+##### HowToBreakIntoTHeField.ipynb   
+
+This notebook explores what those in the industry give as educational advice for those looking to break into the industry. The advice given is ranked and also looked at interms of those who have a higher salary and greater job satisfaction.   
+
+##### BootcampStats.ipynb   
+
+This notebook attempts to give a view of how attending Bootcamps assist in term sof job placement and salary. However no really conrete relationship is found.   
+
+##### Salary.ipynb   
+
+This notebook seeks to show the most influential factors related to salary and job satisfaction while developing a model to predict developer salaries.
+###### Salary_ML.py   
+This python script assists with necessary functions and code to obtain the final model used to predict salaries.
+
 
 ## Results<a name="results"></a>
 
