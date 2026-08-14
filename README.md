@@ -30,6 +30,12 @@ There are 3 notebooks available here to showcase work related to the above quest
 
 There is an additional `.py` file that runs the necessary code to obtain the final model used to predict salary.
 
+These files cover the following topics:
+- BootcampStats.ipynb: Analysis of bootcamp grads regarding their job placements and salaries.
+- HowToBreakIntoTheField.ipynb: Analysis on how to become a software developer.
+- Salary.ipynb: Analysis of some variables as they relate to salary and job satisfaction.
+- Salary_ML.py: A python scrip that builds a Linear Regression model to predict salary.
+
 ## Results<a name="results"></a>
 
 The main findings of the code can be found at the post available [here](https://medium.com/@josh_2774/how-do-you-become-a-developer-5ef1c1c68711).
